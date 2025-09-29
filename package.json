@@ -1,0 +1,29 @@
+{
+    "name": "mixin-design-pattern",
+    "version": "1.0.0",
+    "description": "Implementation of Mixin Design Pattern in Playwright Framework to add functionality to a class by 'mixing in' reusable pieces of code, rather than inheriting from another class.",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test --project=chromium",
+        "ci": "npx playwright test --project=chromium --workers=1",
+        "flaky": "npx playwright test --project=chromium --repeat-each=20",
+        "debug": "npx playwright test --project=chromium --debug",
+        "ui": "npx playwright test --project=chromium --ui",
+        "smoke": "npx playwright test --grep @Smoke --project=chromium",
+        "sanity": "npx playwright test --grep @Sanity --project=chromium",
+        "api": "npx playwright test --grep @Api --project=chromium",
+        "regression": "npx playwright test --grep @Regression --project=chromium",
+        "fullTest": "npx playwright test"
+    },
+    "keywords": [],
+    "author": "Ivan Davidov",
+    "license": "ISC",
+    "devDependencies": {
+        "@faker-js/faker": "^9.9.0",
+        "@playwright/test": "^1.55.1",
+        "@types/dotenv": "^6.1.1"
+    },
+    "dependencies": {
+        "dotenv": "^16.5.0"
+    }
+}
